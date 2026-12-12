@@ -1,15 +1,5 @@
 [
   {
-    "ts": "2026-07-28T09:35:45.475915+00:00",
-    "health_ms": 1.9,
-    "indicator_count": 269,
-    "builtin_dataset_count": 12,
-    "wb_preset_count": 9,
-    "globe_country_count": 40,
-    "rss_feed_count": 10,
-    "correlation_ms_50x6": 19.6
-  },
-  {
     "ts": "2026-07-29T09:35:43.218589+00:00",
     "health_ms": 1.7,
     "indicator_count": 269,
@@ -898,5 +888,15 @@
     "globe_country_count": 40,
     "rss_feed_count": 10,
     "correlation_ms_50x6": 10.1
+  },
+  {
+    "ts": "2026-12-12T00:09:30.063812+00:00",
+    "health_ms": 1.5,
+    "indicator_count": 269,
+    "builtin_dataset_count": 12,
+    "wb_preset_count": 9,
+    "globe_country_count": 40,
+    "rss_feed_count": 10,
+    "correlation_ms_50x6": 7.4
   }
 ]
